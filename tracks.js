@@ -101,12 +101,12 @@ const epTracks = [
   {
     id: 'ep-the-art-of-soulless-advance',
     title: 'The Art of Soulless Advance',
-    audio: 'audio/ep/01-the-art-of-soulless-advance.mp3'
+    audio: 'audio/ep/01-the-art-of-soulless-advance.mp3?v=2'
   },
   {
     id: 'ep-plebeian-lament',
     title: 'Plebeian Lament',
-    audio: 'audio/ep/02-plebeian-lament.mp3'
+    audio: 'audio/ep/02-plebeian-lament.mp3?v=2'
   },
   {
     id: 'ep-psychogenic-impotence',
