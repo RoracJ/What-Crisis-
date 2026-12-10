@@ -126,11 +126,6 @@
     });
   }
 
-  // Media link — placeholder until Bandcamp / profile URLs are ready
-  document.getElementById('media-link')?.addEventListener('click', (event) => {
-    event.preventDefault();
-  });
-
   // Keep the cover loop running (some browsers pause muted video on load).
   if (cover && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const kick = () => cover.play().catch(() => {});

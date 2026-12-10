@@ -204,13 +204,6 @@ body {
   text-underline-offset: 3px;
 }
 
-.nav-link--pending,
-.nav-link--pending:hover {
-  color: var(--text-dim);
-  cursor: default;
-  text-decoration: none;
-}
-
 @media (hover: none) and (pointer: coarse) {
   .track-link {
     padding: 0.45em 0.2em;
