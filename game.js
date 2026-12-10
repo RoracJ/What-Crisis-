@@ -680,6 +680,12 @@
 
   function enterLab() {
     if (inLab) return;
+    // Pre-release: finishing the street game returns to the home page.
+    // The lab and everything after it open with the full site (LP release).
+    if (window.SiteAccess && !window.SiteAccess.allows('gallery')) {
+      closeGame();
+      return;
+    }
     inLab = true;
     root.classList.add('is-lab');
     promptEl.classList.remove('is-on');
