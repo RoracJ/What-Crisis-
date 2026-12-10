@@ -9,11 +9,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="portal-config.css?v=3">
   <link rel="stylesheet" href="game-config.css?v=2">
-  <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="styles.css?v=13">
   <link rel="stylesheet" href="game.css?v=12">
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
+
+  <!-- Entry screen: the click that lets the browser start the soundtrack. -->
+  <div class="entry-gate" id="entry-gate">
+    <button type="button" class="entry-btn" id="entry-btn" autofocus>
+      <span class="entry-title">What Crisis?</span>
+      <span class="entry-cta">[ enter ]</span>
+    </button>
+  </div>
 
   <header class="hero">
     <div class="hero-stage">
@@ -126,7 +134,7 @@
 
   <script src="site-access.js?v=4"></script>
   <script src="ambient.js?v=6"></script>
-  <script src="script.js?v=11"></script>
+  <script src="script.js?v=12"></script>
   <script src="game.js?v=15"></script>
 </body>
 </html>

@@ -48,6 +48,9 @@ function resumeHomePortalSoon() {
   setTimeout(resumeHomePortal, 50);
 }
 
+const entryGate = document.getElementById('entry-gate');
+const entryBtn = document.getElementById('entry-btn');
+
 function startHomeAudio() {
   if (!ambient) return;
   if (gameIsOpen()) return;
@@ -310,4 +313,22 @@ function initPortalDebug(stage) {
     sizeInput.value = innerSize;
     applyVars();
   });
+}
+
+// Entry screen — its click is the gesture browsers require before sound.
+if (entryGate && entryBtn) {
+  const enter = () => {
+    if (entryGate.classList.contains('is-leaving')) return;
+    startHomeAudio();
+    resumeHomePortalSoon();
+    if (reducedMotionQuery.matches) {
+      entryGate.hidden = true;
+      return;
+    }
+    entryGate.classList.add('is-leaving');
+    setTimeout(() => { entryGate.hidden = true; }, 1200);
+  };
+  entryBtn.addEventListener('click', enter);
+  entryGate.addEventListener('click', enter);
+  entryBtn.focus({ preventScroll: true });
 }
