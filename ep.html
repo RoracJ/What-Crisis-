@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+  <title>What Crisis? — Monsters In The Water</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ep.css?v=1">
+</head>
+<body>
+  <main class="ep-stage">
+    <video
+      class="ep-cover"
+      id="ep-cover"
+      src="video/web/ep/cover.mp4"
+      poster="assets/ep/cover.jpg"
+      autoplay
+      muted
+      loop
+      playsinline
+      webkit-playsinline
+      disablepictureinpicture
+      preload="auto"
+      aria-hidden="true"
+    ></video>
+
+    <header class="ep-title">
+      <h1><span>What</span> <span>Crisis?</span></h1>
+      <p class="ep-subtitle">Monsters In The Water</p>
+    </header>
+
+    <div class="ep-ui">
+      <ol class="track-list" id="track-list"></ol>
+
+      <div class="player-controls">
+        <button type="button" class="ctrl-btn" id="btn-prev" aria-label="Previous track">&#9664;&#9664;</button>
+        <button type="button" class="ctrl-btn" id="btn-play" aria-label="Play">&#9654;</button>
+        <button type="button" class="ctrl-btn" id="btn-next" aria-label="Next track">&#9654;&#9654;</button>
+      </div>
+    </div>
+
+    <nav class="ep-nav" aria-label="Site navigation">
+      <a href="index.html" class="nav-link" id="home-link">Home</a>
+      <a href="#" class="nav-link nav-link--pending" id="media-link">Media</a>
+    </nav>
+  </main>
+
+  <script src="ambient.js?v=5"></script>
+  <script src="tracks.js?v=8"></script>
+  <script src="ep.js?v=1"></script>
+</body>
+</html>

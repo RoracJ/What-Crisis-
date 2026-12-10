@@ -1,5 +1,6 @@
 // Open music player in compact popup window (desktop) or in-page overlay
-// (coarse pointer / popup-blocked). Same player.html in both cases.
+// (coarse pointer / popup-blocked). Same ep.html in both cases.
+// The LP player (player.html) is parked until the LP release.
 const ambient = window.CrisisAmbient;
 const access = window.SiteAccess;
 const openPlayerBtn = document.getElementById('open-player');
@@ -65,7 +66,7 @@ function closeInlinePlayer() {
 function openInlinePlayer() {
   if (!playerShell || !playerFrame) return;
   pauseHomePortal();
-  playerFrame.src = 'player.html';
+  playerFrame.src = 'ep.html';
   playerShell.hidden = false;
 }
 
@@ -78,12 +79,12 @@ if (openPlayerBtn) {
       return;
     }
 
-    const w = 1000;
-    const h = 650;
+    const w = 760;
+    const h = 800;
     const left = Math.max(0, Math.round((screen.width - w) / 2));
     const top = Math.max(0, Math.round((screen.height - h) / 2));
     const features = `width=${w},height=${h},left=${left},top=${top}`;
-    const popup = window.open('player.html', 'what-crisis-player', features);
+    const popup = window.open('ep.html', 'what-crisis-ep', features);
     // Fine-pointer only: do not fall back to the overlay. Some browsers
     // open the named popup but still return a null handle; overlaying
     // on null would duplicate the player on desktop.

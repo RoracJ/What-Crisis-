@@ -1,7 +1,7 @@
 (function () {
-  const list = typeof playerTracks !== 'undefined' ? playerTracks : tracks;
-  const audio = new Audio();
-  audio.loop = false;
+  const PLAYER_AUDIO_SRC = 'audio/git jules.mp3';
+  const audio = new Audio(PLAYER_AUDIO_SRC);
+  audio.loop = true;
   audio.preload = 'auto';
   const video = document.getElementById('player-video');
   if (video) video.preload = 'metadata';
@@ -16,7 +16,7 @@
   let isPlaying = false;
 
   function renderTrackList() {
-    trackListEl.innerHTML = list
+    trackListEl.innerHTML = tracks
       .map(
         (track, i) => `
           <li class="track-item">
@@ -74,22 +74,13 @@
   }
 
   function loadTrack(index, autoplay = true) {
-    if (!list.length) return;
+    if (!tracks.length) return;
 
-    const i = ((index % list.length) + list.length) % list.length;
-    const track = list[i];
+    const i = ((index % tracks.length) + tracks.length) % tracks.length;
+    const track = tracks[i];
     if (!track) return;
 
     loadVideo(track);
-
-    const src = getTrackAudio(track);
-    if (src && audio.getAttribute('src') !== src) {
-      audio.pause();
-      audio.src = src;
-      audio.load();
-    } else {
-      try { audio.currentTime = 0; } catch { /* not seekable yet */ }
-    }
 
     currentIndex = i;
     updateActiveTrack();
@@ -143,19 +134,9 @@
   renderTrackList();
 
   // Auto-load first track — muted interior; assigned audio file only
-  if (list.length) {
+  if (tracks.length) {
     loadTrack(0, true);
   }
-
-  // Play the EP straight through; stop after the last track.
-  audio.addEventListener('ended', () => {
-    if (currentIndex < list.length - 1) {
-      loadTrack(currentIndex + 1, true);
-    } else {
-      isPlaying = false;
-      updatePlayButton();
-    }
-  });
 
   trackListEl.addEventListener('click', (event) => {
     const btn = event.target.closest('.track-link');
