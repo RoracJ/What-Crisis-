@@ -185,7 +185,7 @@ body {
 
 /* "LP coming soon! / Listen to EP" — replaces the old baked-in "Coming Soon..." */
 .hero-stage {
-  --home-tagline-x: 69%;
+  --home-tagline-x: 72.5%;
   --home-tagline-y: 91.4%;
   container-type: inline-size;
 }
