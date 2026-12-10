@@ -183,6 +183,65 @@ body {
   margin: 0;
 }
 
+/* "LP coming soon! / Listen to EP" — replaces the old baked-in "Coming Soon..." */
+.hero-stage {
+  --home-tagline-x: 69%;
+  --home-tagline-y: 91.4%;
+  container-type: inline-size;
+}
+
+.home-tagline {
+  position: absolute;
+  left: var(--home-tagline-x);
+  top: var(--home-tagline-y);
+  transform: translate(-50%, -100%);
+  z-index: 5;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35em;
+  color: #c9bea4;
+  font-family: "Special Elite", "Courier New", Courier, monospace;
+  font-size: 14px;
+  font-size: clamp(8px, 2.05cqw, 16px);
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.home-tagline span:first-child {
+  font-size: 1.2em;
+}
+
+.home-ep-link {
+  color: #e8e2d4;
+  text-decoration: underline;
+  text-decoration-color: rgba(232, 226, 212, 0.45);
+  text-underline-offset: 3px;
+  transition: color 0.2s, text-decoration-color 0.2s;
+}
+
+.home-ep-link:hover,
+.home-ep-link:focus-visible {
+  color: #fff;
+  text-decoration-color: currentColor;
+  outline: none;
+}
+
+.home-unlock-label {
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-right: 0.6em;
+  color: #c9bea4;
+  font-family: "Special Elite", "Courier New", Courier, monospace;
+  font-size: clamp(0.72rem, 2.1vw, 1rem);
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
 .home-unlock[hidden] {
   display: none !important;
 }

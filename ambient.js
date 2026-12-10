@@ -145,6 +145,7 @@ window.CrisisAmbient = (() => {
     muteDecorativeVideos,
     unlock,
     warm,
+    get: (name) => get(name),
     get current() {
       return current;
     }

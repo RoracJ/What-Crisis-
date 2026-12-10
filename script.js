@@ -70,8 +70,7 @@ function openInlinePlayer() {
   playerShell.hidden = false;
 }
 
-if (openPlayerBtn) {
-  openPlayerBtn.addEventListener('click', () => {
+function openEpPlayer() {
     if (ambient) ambient.silencePage();
 
     if (prefersInlinePlayer()) {
@@ -102,6 +101,17 @@ if (openPlayerBtn) {
         resumeHome();
       }
     }, 400);
+}
+
+if (openPlayerBtn) {
+  openPlayerBtn.addEventListener('click', openEpPlayer);
+}
+
+const openEpLink = document.getElementById('open-ep-link');
+if (openEpLink) {
+  openEpLink.addEventListener('click', (event) => {
+    event.preventDefault();
+    openEpPlayer();
   });
 }
 
@@ -125,9 +135,20 @@ if (playerShell) {
 if (ambient) {
   ambient.silencePage();
   ambient.play('home');
+
+  // Browsers block sound until the visitor interacts with the page, so the
+  // soundtrack starts on the first click, tap or key press anywhere.
+  // Safari/iOS only count touchend/click, so listen for all of them and
+  // stop listening once the track is actually playing.
+  const gestureEvents = ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown'];
+  const homeAudio = ambient.get ? ambient.get('home') : null;
   const unlockHome = () => startHomeAudio();
-  window.addEventListener('pointerdown', unlockHome, { once: true });
-  window.addEventListener('keydown', unlockHome, { once: true });
+  const stopListening = () => {
+    gestureEvents.forEach((type) => window.removeEventListener(type, unlockHome, true));
+  };
+  gestureEvents.forEach((type) => window.addEventListener(type, unlockHome, true));
+  if (homeAudio) homeAudio.addEventListener('play', stopListening, { once: true });
+  else window.addEventListener('pointerdown', stopListening, { once: true });
   window.addEventListener('pageshow', (event) => {
     if (!event.persisted) return;
     if (gameIsOpen() || playerOverlayOpen()) return;
