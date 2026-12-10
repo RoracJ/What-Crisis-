@@ -100,9 +100,9 @@ const tracks = [
  */
 const epTracks = [
   {
-    id: 'ep-volatilely-commanding-isolation',
-    title: 'Volatilely Commanding Isolation',
-    audio: 'audio/ep/01-volatilely-commanding-isolation.mp3',
+    id: 'ep-the-art-of-soulless-advance',
+    title: 'The Art of Soulless Advance',
+    audio: 'audio/ep/01-the-art-of-soulless-advance.mp3',
     video: 'video/web/track-one.mp4'
   },
   {
@@ -112,15 +112,15 @@ const epTracks = [
     video: 'video/web/track-two.mp4'
   },
   {
-    id: 'ep-curmudgeon-and-blunder-bust',
-    title: 'Curmudgeon &amp; Blunder Bust',
-    audio: 'audio/ep/03-curmudgeon-and-blunder-bust.mp3',
+    id: 'ep-psychogenic-impotence',
+    title: 'Psychogenic Impotence',
+    audio: 'audio/ep/03-psychogenic-impotence.mp3',
     video: 'video/web/track-three.mp4'
   },
   {
-    id: 'ep-the-art-of-soulless-advance',
-    title: 'The Art of Soulless Advance',
-    audio: 'audio/ep/04-the-art-of-soulless-advance.mp3',
+    id: 'ep-volatilely-commanding-isolation',
+    title: 'Volatilely Commanding Isolation',
+    audio: 'audio/ep/04-volatilely-commanding-isolation.mp3',
     video: 'video/web/track-four.mp4'
   }
 ];
