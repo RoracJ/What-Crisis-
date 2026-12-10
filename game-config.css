@@ -17,6 +17,11 @@
   /* Hit area (% of artwork width / height) */
   --game-trigger-w: 10%;
   --game-trigger-h: 28%;
+
+  /* "Get a-head?" label beside the businessman's head.
+     x/y = point where the text ENDS (its right edge, vertical middle). */
+  --head-hint-x: 42%;
+  --head-hint-y: 42.5%;
 }
 
 .lab-machine {

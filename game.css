@@ -17,6 +17,44 @@
   outline-offset: 3px;
 }
 
+/* "Get a-head?" — typewriter label beside the headed businessman */
+.hero-stage {
+  container-type: inline-size;
+}
+
+.head-hint {
+  position: absolute;
+  left: var(--head-hint-x);
+  top: var(--head-hint-y);
+  transform: translate(-100%, -50%);
+  z-index: 5;
+  border: none;
+  padding: 0.2em 0.3em;
+  background: transparent;
+  color: #d8d2c2;
+  font-family: "Special Elite", "Courier New", Courier, monospace;
+  font-size: 13px;
+  font-size: clamp(9px, 2.3cqw, 18px);
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  text-shadow: 0 0 3px #000, 0 0 6px rgba(0, 0, 0, 0.85);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: color 0.2s;
+}
+
+.head-hint:hover,
+.head-hint:focus-visible {
+  color: #f0ebe0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  outline: none;
+}
+
+.head-hint[hidden] {
+  display: none;
+}
+
 body.game-debug .game-trigger {
   outline: 2px dashed rgba(232, 80, 54, 0.85);
   outline-offset: 2px;

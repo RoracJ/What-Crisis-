@@ -777,6 +777,24 @@
     openGame();
   });
 
+  const hint = document.getElementById('open-game-hint');
+  if (hint) {
+    if (!canPlayGame()) {
+      hint.hidden = true;
+    } else {
+      hint.addEventListener('pointerdown', () => {
+        if (ambient) ambient.unlock();
+        warmGameAssets();
+      });
+      hint.addEventListener('click', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        if (ambient) ambient.unlock();
+        openGame();
+      });
+    }
+  }
+
   /* Unlocked visitors: warm street sprites on first real gesture only. */
   if (canPlayGame()) {
     window.addEventListener('pointerdown', warmGameAssets, { once: true });

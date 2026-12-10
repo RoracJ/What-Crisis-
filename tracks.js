@@ -89,6 +89,44 @@ const tracks = [
   }
 ];
 
+/*
+ * ═══════════════════════════════════════════════════════════
+ *  PLAYER TRACKLIST — Monsters In The Water (EP)
+ * ═══════════════════════════════════════════════════════════
+ *
+ * The player reads `playerTracks`. The hidden gallery still reads the
+ * eight LP entries in `tracks` above. When the LP launches, point
+ * `playerTracks` back at `tracks` (or add the LP songs here).
+ */
+const epTracks = [
+  {
+    id: 'ep-volatilely-commanding-isolation',
+    title: 'Volatilely Commanding Isolation',
+    audio: 'audio/ep/01-volatilely-commanding-isolation.mp3',
+    video: 'video/web/track-one.mp4'
+  },
+  {
+    id: 'ep-plebeian-lament',
+    title: 'Plebeian Lament',
+    audio: 'audio/ep/02-plebeian-lament.mp3',
+    video: 'video/web/track-two.mp4'
+  },
+  {
+    id: 'ep-curmudgeon-and-blunder-bust',
+    title: 'Curmudgeon &amp; Blunder Bust',
+    audio: 'audio/ep/03-curmudgeon-and-blunder-bust.mp3',
+    video: 'video/web/track-three.mp4'
+  },
+  {
+    id: 'ep-the-art-of-soulless-advance',
+    title: 'The Art of Soulless Advance',
+    audio: 'audio/ep/04-the-art-of-soulless-advance.mp3',
+    video: 'video/web/track-four.mp4'
+  }
+];
+
+const playerTracks = epTracks;
+
 const GALLERY_ARMS = [
   { name: 'top', degrees: 0 },
   { name: 'upper-right', degrees: 45 },

@@ -4,7 +4,7 @@
  * ═══════════════════════════════════════════════════════════
  *
  * FULL        develop/test everything
- * PRERELEASE  homepage + player; Track 1 only; hidden layers dark (live)
+ * PRERELEASE  homepage + EP player + first mini-game; hidden layers dark (live)
  * UNLOCKED    full site for every visitor (no code required)
  *
  * In PRERELEASE, a visitor who already unlocked on this browser
@@ -49,12 +49,11 @@ window.SiteAccess = (() => {
 
   function allows(feature) {
     if (isOpen()) return true;
-    return feature === 'home' || feature === 'player' || feature === 'unlock';
+    return feature === 'home' || feature === 'player' || feature === 'game' || feature === 'unlock';
   }
 
   function canPlayTrack(index) {
-    if (isOpen()) return true;
-    return Number(index) === 0;
+    return true;
   }
 
   const UNLOCK_HASH = 'c4ec6eceba5cbb8a0fcb87814000c76014735d15272644c01286704fc70ca2e5';
