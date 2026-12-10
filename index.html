@@ -41,7 +41,8 @@
 
       <button type="button" class="game-trigger" id="open-game" aria-label="Something in the crowd looks back"></button>
       <button type="button" class="head-hint" id="open-game-hint">Get a-head?</button>
-      <button type="button" class="portal-open" id="open-player" aria-label="Open music player"></button>
+      <!-- Portal click disabled for the EP release; the "Monsters in the Water" link opens the EP page. Remove `hidden` to turn it back on. -->
+      <button type="button" class="portal-open" id="open-player" aria-label="Open music player" hidden></button>
       <p class="home-tagline">
         <span>LP coming soon!</span>
         <span>Listen to EP - <a href="ep.html" class="home-ep-link" id="open-ep-link">"Monsters in the Water"</a></span>
@@ -125,7 +126,7 @@
 
   <script src="site-access.js?v=4"></script>
   <script src="ambient.js?v=6"></script>
-  <script src="script.js?v=10"></script>
+  <script src="script.js?v=11"></script>
   <script src="game.js?v=14"></script>
 </body>
 </html>

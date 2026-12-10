@@ -103,7 +103,8 @@ function openEpPlayer() {
     }, 400);
 }
 
-if (openPlayerBtn) {
+// Portal click is off for the EP release (button is `hidden` in index.html).
+if (openPlayerBtn && !openPlayerBtn.hidden) {
   openPlayerBtn.addEventListener('click', openEpPlayer);
 }
 
