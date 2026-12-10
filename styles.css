@@ -185,7 +185,8 @@ body {
 
 /* "LP coming soon! / Listen to EP" — replaces the old baked-in "Coming Soon..." */
 .hero-stage {
-  --home-tagline-x: 72.5%;
+  /* Right edge of the two lines (they're right-aligned) */
+  --home-tagline-right: 94%;
   --home-tagline-y: 91.4%;
   container-type: inline-size;
 }
@@ -204,9 +205,9 @@ body {
 
 .home-tagline {
   position: absolute;
-  left: var(--home-tagline-x);
+  left: var(--home-tagline-right);
   top: var(--home-tagline-y);
-  transform: translate(-50%, -100%);
+  transform: translate(-100%, -100%);
   z-index: 5;
   margin: 0;
   display: flex;
@@ -226,6 +227,10 @@ body {
   font-size: 2.4em;
   line-height: 1;
   margin-bottom: 0.35em;
+}
+
+.home-tagline span:last-child {
+  font-size: clamp(0.72rem, 2.1vw, 1rem);
 }
 
 .home-ep-link {
@@ -251,7 +256,7 @@ body {
   margin-right: 0.6em;
   color: #c9bea4;
   font-family: "Special Elite", "Courier New", Courier, monospace;
-  font-size: clamp(0.72rem, 2.1vw, 1rem);
+  font-size: clamp(8px, 2.05cqw, 16px);
   letter-spacing: 0.08em;
   white-space: nowrap;
 }
