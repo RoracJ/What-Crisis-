@@ -190,6 +190,18 @@ body {
   container-type: inline-size;
 }
 
+/* Covers the "Coming Soon..." baked into the artwork; the artwork file itself is untouched. */
+.coming-soon-cover {
+  position: absolute;
+  left: 53.4914%;
+  top: 87.8906%;
+  width: 27.668%;
+  height: 3.5156%;
+  z-index: 3;
+  pointer-events: none;
+  user-select: none;
+}
+
 .home-tagline {
   position: absolute;
   left: var(--home-tagline-x);
