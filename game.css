@@ -31,7 +31,7 @@
   border: none;
   padding: 0.2em 0.3em;
   background: transparent;
-  color: #d8d2c2;
+  color: var(--home-text, #ac9f8f);
   font-family: "Special Elite", "Courier New", Courier, monospace;
   font-size: 13px;
   font-size: clamp(9px, 2.3cqw, 18px);
@@ -45,7 +45,7 @@
 
 .head-hint:hover,
 .head-hint:focus-visible {
-  color: #f0ebe0;
+  color: #d8d2c2;
   text-decoration: underline;
   text-underline-offset: 3px;
   outline: none;

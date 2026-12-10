@@ -187,6 +187,8 @@ body {
 .hero-stage {
   /* Right edge of the two lines (they're right-aligned) */
   --home-tagline-right: 94%;
+  /* New home-page words match the cream of the "What Crisis?" lettering in the artwork */
+  --home-text: #ac9f8f;
   --home-tagline-y: 91.4%;
   container-type: inline-size;
 }
@@ -214,7 +216,7 @@ body {
   flex-direction: column;
   align-items: flex-end;
   gap: 0.35em;
-  color: #c9bea4;
+  color: var(--home-text);
   font-family: "Special Elite", "Courier New", Courier, monospace;
   font-size: 14px;
   font-size: clamp(8px, 2.05cqw, 16px);
@@ -234,17 +236,16 @@ body {
 }
 
 .home-ep-link {
-  color: #e8e2d4;
+  color: var(--home-text);
   text-decoration: underline;
-  text-decoration-color: rgba(232, 226, 212, 0.45);
+  text-decoration-color: currentColor;
   text-underline-offset: 3px;
   transition: color 0.2s, text-decoration-color 0.2s;
 }
 
 .home-ep-link:hover,
 .home-ep-link:focus-visible {
-  color: #fff;
-  text-decoration-color: currentColor;
+  color: #d8d2c2;
   outline: none;
 }
 
@@ -254,7 +255,7 @@ body {
   top: 50%;
   transform: translateY(-50%);
   margin-right: 0.6em;
-  color: #c9bea4;
+  color: var(--home-text);
   font-family: "Special Elite", "Courier New", Courier, monospace;
   font-size: clamp(8px, 2.05cqw, 16px);
   letter-spacing: 0.08em;
