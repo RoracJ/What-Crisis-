@@ -491,3 +491,25 @@ body {
 .portal-debug-actions button:hover {
   background: rgba(79, 195, 247, 0.3);
 }
+
+/* ── Phones / touch screens: keep the tagline and code field on the artwork ── */
+@media (hover: none) and (pointer: coarse) {
+  .hero-stage {
+    --home-tagline-y: 90.6%;
+  }
+
+  /* Scale with the artwork (not the screen) so it keeps its desktop proportions */
+  .home-tagline span:last-child {
+    font-size: 2.3cqw;
+  }
+
+  /* Sit the code field on the bottom of the artwork instead of hanging off it */
+  .home-unlock {
+    top: auto;
+    bottom: 1.2%;
+  }
+
+  .home-unlock input {
+    min-height: 34px;
+  }
+}
